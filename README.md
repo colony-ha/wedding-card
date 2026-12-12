@@ -7,7 +7,6 @@
 ## تجربة الموقع
 
 - الموقع الحالي: https://colony-ha.github.io/wedding-card/
-- صفحة إنشاء الدعوة: https://colony-ha.github.io/wedding-card/maker.html
 
 ## الترخيص
 
